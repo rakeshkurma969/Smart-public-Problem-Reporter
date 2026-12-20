@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrator Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Smart Public Problem Reporter</h1>
+    <p>Administrator Portal</p>
+</header>
+
+<main>
+    <h2>Administrator Login</h2>
+
+    <form id="adminLoginForm">
+        <label>Admin Username</label>
+        <input type="text" id="adminUsername"
+               placeholder="Enter username" required>
+
+        <label>Admin Password</label>
+        <input type="password" id="adminPassword"
+               placeholder="Enter password" required>
+
+        <button type="submit">Admin Login</button>
+    </form>
+
+    <p id="adminMessage" aria-live="polite"></p>
+    <p><a href="login.html">Back to User Login</a></p>
+</main>
+
+<script src="admin-login.js"></script>
+</body>
+</html>

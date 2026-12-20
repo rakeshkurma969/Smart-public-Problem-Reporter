@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="admin-dashboard.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Administrator Dashboard</h1>
+        <p>View and manage public problem reports.</p>
+    </header>
+
+    <main class="container">
+
+        <div class="user-bar">
+            <p>Administrator</p>
+            <button id="adminLogout" type="button">Logout</button>
+        </div>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Total Reports</h3>
+                <p id="totalCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="pendingCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>In Progress</h3>
+                <p id="progressCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Resolved</h3>
+                <p id="resolvedCount">0</p>
+            </div>
+        </section>
+
+        <section class="reports-section">
+            <h2>All Submitted Reports</h2>
+            <button id="exportButton" type="button">Export Reports as CSV</button>
+            <div id="allReports">
+                <p>No reports submitted yet.</p>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

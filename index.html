@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Public Problem Reporter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Smart Public Problem Reporter</h1>
+        <p>Report public problems and help improve your community.</p>
+    </header>
+
+    <main class="container">
+
+        <div class="user-bar">
+            <p id="userWelcome">Welcome!</p>
+            <button id="logoutButton" type="button">Logout</button>
+        </div>
+
+        <section class="form-card">
+            <h2>Submit a Public Problem</h2>
+
+            <form id="reportForm">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name" required>
+
+                <label for="category">Problem Category</label>
+                <select id="category" required>
+                    <option value="">Select a category</option>
+                    <option value="Garbage">Garbage</option>
+                    <option value="Road Damage">Road Damage</option>
+                    <option value="Water Leakage">Water Leakage</option>
+                    <option value="Streetlight">Streetlight</option>
+                    <option value="Drainage">Drainage</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="location">Problem Location</label>
+                <input
+                    type="text"
+                    id="location"
+                    placeholder="Enter the problem location"
+                    required
+                >
+
+                <label for="description">Problem Description</label>
+                <textarea
+                    id="description"
+                    rows="4"
+                    placeholder="Explain the problem..."
+                    required
+                ></textarea>
+
+                <label for="problemPhoto">Upload Problem Photo</label>
+                <input
+                    type="file"
+                    id="problemPhoto"
+                    accept="image/*"
+                    required
+                >
+                <small>Choose an image smaller than 1 MB.</small>
+
+                <div id="photoPreview"></div>
+
+                <button type="submit">Submit Report</button>
+
+                <p id="message"></p>
+
+            </form>
+        </section>
+
+        <section class="reports-section">
+            <h2>My Submitted Reports</h2>
+            <div id="myReports">
+                <p>Your submitted complaints will appear here.</p>
+            </div>
+        </section>
+
+        <p class="admin-link">
+            Administrator?
+            <a href="admin-login.html">Admin Login</a>
+        </p>
+
+    </main>
+
+</body>
+</html>
+
